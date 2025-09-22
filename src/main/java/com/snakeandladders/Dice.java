@@ -1,0 +1,28 @@
+package com.snakeandladders;
+
+import java.util.Random;
+
+public class Dice {
+    private int sides;
+    private Random random;
+
+    public Dice(int sides) {
+        this.sides = sides;
+        this.random = new Random();
+    }
+
+    public int roll() {
+        return random.nextInt(sides) + 1;
+    }
+
+    public int getSides() {
+        return sides;
+    }
+
+    @Override
+    public String toString() {
+        return "Dice{" +
+                "sides=" + sides +
+                '}';
+    }
+}
